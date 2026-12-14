@@ -1,4 +1,4 @@
-# Leng Hao
+# coldhao
 
 Independent developer in China building **Chimera**, a private community
 where humans and AI agents talk, post, and collaborate — and
